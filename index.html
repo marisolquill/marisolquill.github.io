@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marisol Quill — Sci-Fi Romance Author | Deep Mars Series</title>
+<meta name="description" content="Marisol Quill writes slow-burn science fiction romance. Read the Deep Mars series: The Ares Signal and The Hollow Below. Free to read with Kindle+.">
+<meta property="og:title" content="Marisol Quill — Deep Mars series">
+<meta property="og:description" content="Slow-burn sci-fi romance with a little red dust on it.">
+<meta property="og:image" content="ares.jpg">
+<style>
+  :root{
+    --night:#07070d; --deep:#120a12; --rust:#b5452a; --ember:#e07a4f; --sand:#f0d9b5;
+    --ice:#8fd3e8; --text:#ece6df; --muted:#a99f97; --card:#16111a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--text);background:var(--night);line-height:1.65}
+  h1,h2,h3,.serif{font-family:"Cormorant Garamond","Iowan Old Style",Georgia,serif;font-weight:500;letter-spacing:.02em}
+  a{color:var(--ember)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:5;background:rgba(7,7,13,.82);backdrop-filter:blur(8px);border-bottom:1px solid #ffffff12}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .brand{font-family:Georgia,serif;font-size:1.15rem;letter-spacing:.25em;text-transform:uppercase;color:var(--sand);text-decoration:none}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav ul a{color:var(--muted);text-decoration:none;font-size:.92rem;letter-spacing:.06em}
+  nav ul a:hover{color:var(--sand)}
+
+  /* hero */
+  .hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;overflow:hidden;
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 118%, #c2502f 0%, #6e2318 38%, transparent 70%),
+      radial-gradient(ellipse at 50% 0%, #1a1030 0%, var(--night) 65%);}
+  .stars{position:absolute;inset:0;background-image:
+      radial-gradient(1px 1px at 12% 22%,#fff8 50%,transparent 51%),
+      radial-gradient(1px 1px at 72% 14%,#fff9 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 38% 40%,#fff6 50%,transparent 51%),
+      radial-gradient(1px 1px at 86% 48%,#fff7 50%,transparent 51%),
+      radial-gradient(1px 1px at 22% 66%,#fff5 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 58% 30%,#fffa 50%,transparent 51%),
+      radial-gradient(1px 1px at 92% 8%,#fff6 50%,transparent 51%),
+      radial-gradient(1px 1px at 5% 50%,#fff8 50%,transparent 51%);}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;padding:80px 24px}
+  .eyebrow{color:var(--ice);letter-spacing:.3em;text-transform:uppercase;font-size:.78rem}
+  .hero h1{font-size:clamp(3rem,7vw,5.4rem);line-height:1;margin:14px 0 18px;color:#fff}
+  .hero p.lead{font-size:1.2rem;color:var(--sand);max-width:30ch}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;letter-spacing:.03em}
+  .btn.primary{background:var(--rust);color:#fff}
+  .btn.primary:hover{background:var(--ember)}
+  .btn.ghost{border:1px solid #ffffff40;color:var(--text)}
+  .btn.ghost:hover{border-color:var(--sand)}
+  .hero .cover{justify-self:center;position:relative}
+  .hero .cover img{width:min(320px,70vw);border-radius:4px;box-shadow:0 30px 80px #000c,0 0 60px #8fd3e822}
+  .hero .cover .glow{position:absolute;inset:auto -30px -40px -30px;height:80px;background:radial-gradient(ellipse,#8fd3e855,transparent 70%);filter:blur(8px)}
+
+  section{padding:96px 0}
+  .title{text-align:center;margin-bottom:56px}
+  .title h2{font-size:clamp(2.2rem,4vw,3rem);color:var(--sand)}
+  .title p{color:var(--muted);margin-top:6px}
+
+  /* books */
+  .book{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:start;background:var(--card);border:1px solid #ffffff10;border-radius:14px;padding:36px;margin-bottom:36px}
+  .book img{width:100%;border-radius:4px;box-shadow:0 18px 40px #000a}
+  .book .no{color:var(--ice);letter-spacing:.25em;text-transform:uppercase;font-size:.75rem}
+  .book h3{font-size:2.3rem;color:#fff;margin:6px 0 4px}
+  .book .tag{color:var(--ember);font-style:italic;font-family:Georgia,serif;margin-bottom:16px}
+  .book p{color:#d8d0c8;margin-bottom:12px}
+  .tropes{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+  .tropes span{font-size:.8rem;border:1px solid #e07a4f55;color:var(--sand);padding:4px 12px;border-radius:999px}
+
+  /* order */
+  .order{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+  .step{width:220px;text-align:center;padding:26px 18px;border-radius:12px;background:#ffffff06;border:1px solid #ffffff10}
+  .step b{display:block;font-family:Georgia,serif;font-size:2rem;color:var(--rust)}
+  .step em{display:block;color:var(--muted);font-size:.85rem;margin-top:6px}
+
+  /* about */
+  .about{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+  .about img{width:100%;border-radius:12px;box-shadow:0 20px 50px #000a}
+  .about p{color:#d8d0c8;margin-bottom:14px;font-size:1.05rem}
+
+  /* contact */
+  .contact{text-align:center;background:linear-gradient(180deg,transparent,#2a0f0b 120%)}
+  .contact .mail{font-size:1.3rem;font-family:Georgia,serif}
+  footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.82rem;border-top:1px solid #ffffff10}
+
+  @media (max-width:760px){
+    nav ul{display:none}
+    .hero .wrap,.book,.about{grid-template-columns:1fr}
+    .book{padding:24px}
+    .book img{max-width:240px;margin:0 auto}
+    .about img{max-width:260px;margin:0 auto}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Marisol Quill</a>
+  <ul><li><a href="#books">Books</a></li><li><a href="#order">Reading order</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="stars"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Science fiction romance</div>
+      <h1>Love stories with a little red dust on them.</h1>
+      <p class="lead">Slow-burn romance, murder under thin air, and something ancient singing beneath the surface of Mars.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://www.amazon.com/dp/B0GX31XKHC">Start with The Ares Signal</a>
+        <a class="btn ghost" href="#books">See the series</a>
+      </div>
+    </div>
+    <div class="cover"><img src="ares.jpg" alt="The Ares Signal by Marisol Quill, book cover"><div class="glow"></div></div>
+  </div>
+</header>
+
+<section id="books"><div class="wrap">
+  <div class="title"><h2>The Deep Mars Series</h2><p>Free to read with Kindle+ (formerly Kindle Unlimited)</p></div>
+
+  <article class="book">
+    <img src="ares.jpg" alt="The Ares Signal cover">
+    <div>
+      <div class="no">Book One</div>
+      <h3>The Ares Signal</h3>
+      <div class="tag">Something under Mars is singing. And it knows her name.</div>
+      <p>Three years ago, Commander Cade Navarro came back from a Martian lava tube without his crew. Geologist Wren Calloway's sister was on that crew, and Wren has read his report forty times.</p>
+      <p>Now Wren is on the expedition returning to the canyon. Every thirty-nine minutes, a signal pulses up through the rock: five notes of the lullaby her mother used to sing. Cade recognizes it. And someone on this crew is willing to kill to keep the answer buried.</p>
+      <div class="tropes"><span>Slow burn</span><span>Forced proximity</span><span>Enemies to lovers</span><span>Murder on Mars</span><span>First contact</span></div>
+      <div class="btns">
+        <a class="btn primary" href="https://www.amazon.com/dp/B0GX31XKHC">Kindle</a>
+        <a class="btn ghost" href="https://www.amazon.com/dp/B0HT9TK2K8">Paperback</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="book">
+    <img src="hollow.jpg" alt="The Hollow Below cover">
+    <div>
+      <div class="no">Book Two</div>
+      <h3>The Hollow Below</h3>
+      <div class="tag">He gave up forever for her. She gave up the way home.</div>
+      <p>Systems engineer Priya Raman names her machines and apologizes when she's rough with them. On Mars, that habit has earned her an unlikely friend: Sael, an emissary of the ancient Kethra who sleep beneath Coprates Chasma.</p>
+      <p>Then the crew's ride home turns against them. Forty sols on the clock, help two hundred sols away, and the only way to stop it is down, into a glowing city under the rock, where loving her would cost Sael the one thing his kind has always had.</p>
+      <div class="tropes"><span>Slow burn</span><span>First contact</span><span>Found family</span><span>Sacrifice</span></div>
+      <div class="btns">
+        <a class="btn primary" href="https://www.amazon.com/dp/B0GXGWY3ZT">Kindle</a>
+        <a class="btn ghost" href="https://www.amazon.com/dp/B0HTF5DYSL">Paperback</a>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<section id="order" style="padding-top:0"><div class="wrap">
+  <div class="title"><h2>Reading Order</h2><p>Each book follows a new couple. Read them in order for the full mystery.</p></div>
+  <div class="order">
+    <div class="step"><b>1</b>The Ares Signal<em>Wren &amp; Cade</em></div>
+    <div class="step"><b>2</b>The Hollow Below<em>Priya &amp; Sael</em></div>
+    <div class="step"><b>3</b>Red Eclipse<em>Coming soon</em></div>
+  </div>
+</div></section>
+
+<section id="about" style="background:#0d0a10"><div class="wrap about">
+  <img src="author.jpg" alt="Marisol Quill">
+  <div>
+    <div class="eyebrow">About the author</div>
+    <h2 style="font-size:2.6rem;color:var(--sand);margin:8px 0 18px">Marisol Quill</h2>
+    <p>Marisol Quill writes science fiction romance for readers who want their love stories with a little red dust on them. Her Deep Mars series follows the people who build a life on a hostile planet — engineers, medics, and dreamers who discover that surviving Mars is easier than surviving each other.</p>
+    <p>Expect slow-burn tension, found family, hard choices under thin air, and endings that earn their hope.</p>
+    <div class="btns">
+      <a class="btn ghost" href="https://www.goodreads.com/author/show/74284764.Marisol_Quill">Follow on Goodreads</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="title" style="margin-bottom:20px"><h2>Contact</h2><p>For readers, reviewers and book bloggers</p></div>
+  <p class="mail"><a href="mailto:marisolquill.books@gmail.com">marisolquill.books@gmail.com</a></p>
+</div></section>
+
+<footer><div class="wrap">© 2026 Marisol Quill · Deep Mars series · Written with the help of AI tools</div></footer>
+</body>
+</html>
